@@ -1,4 +1,4 @@
-# ꧌ 𝘼𝙏𝙏𝙀𝙉𝙏𝙄𝙊𝙉!!! ﾉVAN ℬRAGUNSKY! ━━╋━ 
+# ꧌ 𝘼𝙏𝙏𝙀𝙉𝙏𝙄𝙊𝙉!!! ﾉVAN ℬRAGINSKY! ━━╋━ 
 <p align="center"><img src="https://i.postimg.cc/QCTLh22N/image-2024-05-23-214602091.png" width="100%" alt="image"></p>
 
 ![demo](https://64.media.tumblr.com/5b7797ccbfbec15c0d7250613b192f94/05179435031f16b4-cd/s2048x3072/d830875a7968b2c4d4b75fa0d2204b3a0b24cf07.gifv)
