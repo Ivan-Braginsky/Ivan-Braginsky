@@ -4,12 +4,13 @@
 ![demo](https://64.media.tumblr.com/5b7797ccbfbec15c0d7250613b192f94/05179435031f16b4-cd/s2048x3072/d830875a7968b2c4d4b75fa0d2204b3a0b24cf07.gifv)
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=६+Я+прячу+тёмный+секрет,+никто+не+догадается+из-за+моего+милого+лица...!+ໃᣟ݂+˙&width=1000&height=50&color=E8E8E8&size=24&pause=3000&repeat=true)](https://git.io/typing-svg)
 <div align="center">
+<div align="center">
   <table>
     <tr>
       <td style="vertical-align: middle;">
         <img src="https://64.media.tumblr.com/1886e5f0eab08173373784bec7b7e80a/05179435031f16b4-0f/s400x600/7681e1db9473f2b0a391049dbc7b4a249edc3ee6.gifv" width="300" alt="demo">
       </td>
-      <td style="vertical-align: middle;">
+      <td style="vertical-align: middle; padding-right: 30px;">
         ྀི︶˚̣̣̣ 𝓘𝓥𝓐𝓝ㅤ｡︵ or ︵ㅤ𝙎𝙔𝙑𝙊𝙍 ິ 𓈒ֺּׅ‿◞ <br>
         ㅤᛝ 16 years old, ┃ looking 4 friend<br>
         ㅤ﹒﹒sx1(w2)sx36ㅤ ⑅ㅤENFJ  ⁺⊹． <br>
@@ -19,13 +20,11 @@
         </details>
       </td>
       <td style="vertical-align: middle;">
-        &nbsp;&nbsp;
-      </td>
-      <td style="vertical-align: middle;">
-        <img src="https://s10.iimage.su/s/01/gug8V3cxosWHg43m52RdsXPFRVH16ITzP3MMY2zlw.png" width="225" alt="png">
+        <img src="https://s10.iimage.su/s/01/gug8V3cxosWHg43m52RdsXPFRVH16ITzP3MMY2zlw.png" width="200" alt="png">
       </td>
     </tr>
   </table>
+</div>
 </div>
 </p>
 <p align="center"><img src="https://64.media.tumblr.com/70a6516c06ce2d59ceff523b7c9ad2f0/85313a10d142e98e-bd/s400x600/d53bef6d154e2894bffd1753a004fae86dd32cbc.pnj" width="100%" alt="image"></p>
