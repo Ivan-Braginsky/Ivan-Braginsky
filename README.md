@@ -87,7 +87,7 @@
 <img src="https://i.pinimg.com/736x/33/81/2d/33812d003da1bd6eadfa1b7fba5842cb.jpg" width="300" alt="third">
 
 **ㅤㅤㅤ⠀ ̣̣ ͜ 𓈒 ˚◞ℐnformation⠀ ̣̣✚ ... ↓**
-- ˂ ℐ'm often busy tbh, so whisper at me so I actually notice n reply to ur msg. Don't be scared to come up n sit next to me (unless my nickname has "dniuf" lol) — n feel free to try n get to know me. But pls watch ur language n don't act super weird or overly hyper. Respect me n my personal boundaries, n I'll respect urs in return.ㅤ◞ 𓏵 ⏦ﾟ
+- ˂ ℐ'm often busy tbh, so whisper at me so I actually notice n reply to ur msg. Don't be scared to come up n sit next to me (unless my nickname has "dniuf" lol) — n feel free to try n get to know me. But pls watch ur words n don't act super weird or overly hyper. Respect me n my personal boundaries, n I'll respect urs in return.ㅤ◞ 𓏵 ⏦ﾟ
 
 **ㅤㅤㅤㅤ⠀ ̣̣ ͜ 𓈒 ˚◞ℒanguages⠀ ̣̣✚ ... ↓**
 - ˂ 𝒮peak - EngノGerノPol ... ‿◞ ྀི
