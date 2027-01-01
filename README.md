@@ -29,8 +29,6 @@
 </p>
 <p align="center"><img src="https://64.media.tumblr.com/70a6516c06ce2d59ceff523b7c9ad2f0/85313a10d142e98e-bd/s400x600/d53bef6d154e2894bffd1753a004fae86dd32cbc.pnj" width="100%" alt="image"></p>
       <p align="center">
-  <img src="https://64.media.tumblr.com/14f1523179980b45ee196a814bc3532a/05179435031f16b4-6f/s2048x3072/f145f1487b7e787350cf84066b8b66ea51a788df.png" width="400" alt="center image">
-</p>
      <p align="center">
   <img src="https://64.media.tumblr.com/1ee9106eba319bb8dd55605810529a37/05179435031f16b4-14/s1280x1920/c9f2fc19e294e2b1cae183c8fcf5931bfd103eb9.gifv" width="265" alt="gif1">
   <img src="https://64.media.tumblr.com/15e040a37dbe859d8c71ea4efdcafab8/05179435031f16b4-a9/s250x400/d7995db645300212672b15fb3f95fbeea14e2201.gifv" width="250" alt="gif2">
