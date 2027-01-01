@@ -42,3 +42,56 @@
   &nbsp;
   <img src="https://img.shields.io/badge/love%20u%20all%20!!%20Happy%20New%20Year!-000000?style=flat&labelColor=000000&color=000000&logoColor=FFFFFF" alt="right">
 </p>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <details>
+        <summary>ㅤ ˖۫⠀⑅ 𝒟o 𝒩ot ㇏‿︵ℐnteract ‿̼͙̈ ͜͜͜໒꒱</summary>
+
+<img src="https://i.pinimg.com/736x/0d/d9/1a/0dd91ae44ded1c44e5d19867da453bcf.jpg" width="300" alt="DNI">
+
+**ㅤㅤㅤ⠀ ̣̣ ͜ 𓈒 ˚◞ℬasic 𝓓𝓝𝓘⠀ ̣̣✚ ... ↓**
+- ˂ 𝓡ussophobia⠀e ͜ ̣̣̥ ͝ །†
+- ˂ 𝓓arkshippers ˖۫⠀ॱ༏ིྀ
+- ˂ 𝓟roshippers ۫ ִ ⑅ ݂݂ ᣟ݂
+- ˂ 𝓝eo-Nazism  ͜ ◞།
+- ˂ 𝓝azism ‿◞ ྀི
+- ˂ 𝓧enophobia ‿࿔ᓭི༏
+      </details>
+    </td>
+    <td width="33%" valign="top">
+      <details>
+        <summary>⠀ㅤㅤ ノℳy ℐnterests ͜ ◞ ིྀ ͝ །†'</summary>
+
+<img src="https://i.pinimg.com/736x/47/70/cf/4770cf34d22f19f3c07c9a350b9d652f.jpg" width="300" alt="BYI">
+
+**ㅤㅤㅤㅤ⠀ ̣̣ ͜ 𓈒 ˚◞ℋobby⠀ ̣̣✚ ... ↓**
+- ˂ 𝒯ypology ͜ ̣̣̥ ͝ །†
+- ˂ ℋistory ˖۫⠀ॱ༏ིྀ
+- ˂ ℳilitary theme ۫ ִ ⑅ ݂݂ ᣟ݂
+- ˂ ℋistory of Russia  ͜ ◞།
+- ˂ ℒearning languages◞ ྀི　 ྀི◟
+  
+**ㅤㅤㅤㅤ⠀ ̣̣ ͜ 𓈒 ˚◞ℱandoms⠀ ̣̣✚ ... ↓**
+- ˂ 𝒞ountryhumans⠀܄𓏫⁞⑅
+- ˂ ℋetaliaㅤॱֺּׅ༏ིྀ𓏽ִ
+- ˂ ℰnneagramm (𝒞ommunity) ‿౨ৎ ˲˲
+- ˂ ℱriday night funkin ︵ . •ྀི 
+     </details>
+    </td>
+    <td width="33%" valign="top">
+      <details>
+        <summary>⠀ㅤㅤㅤ 𓏴˖ྀི 𝒜bout ℳe 𓂃◞ ֪ ⑅　 </summary>
+
+<img src="https://i.pinimg.com/736x/33/81/2d/33812d003da1bd6eadfa1b7fba5842cb.jpg" width="300" alt="third">
+
+**ㅤㅤㅤ⠀ ̣̣ ͜ 𓈒 ˚◞ℐnformation⠀ ̣̣✚ ... ↓**
+- ˂ ℐ'm often busy tbh, so whisper at me so I actually notice n reply to ur msg. Don't be scared to come up n sit next to me (unless my nickname has "dniuf" lol) — n feel free to try n get to know me. But pls watch ur language n don't act super weird or overly hyper. Respect me n my personal boundaries, n I'll respect urs in return.ㅤ◞ 𓏵 ⏦ﾟ
+
+**ㅤㅤㅤㅤ⠀ ̣̣ ͜ 𓈒 ˚◞ℒanguages⠀ ̣̣✚ ... ↓**
+- ˂ 𝒮peak - EngノGerノPol ... ‿◞ ྀི
+      </details>
+    </td>
+  </tr>
+</table>
