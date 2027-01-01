@@ -42,7 +42,7 @@
   &nbsp;
   <img src="https://img.shields.io/badge/love%20u%20all%20!!%20Happy%20New%20Year!-000000?style=flat&labelColor=000000&color=000000&logoColor=FFFFFF" alt="right">
 </p>
-
+<div align="center">
 <table>
   <tr>
     <td width="33%" valign="top">
